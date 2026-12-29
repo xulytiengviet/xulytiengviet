@@ -1,27 +1,28 @@
-# xulytiengviet — GitHub Pages & Google Search Console
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/viet-dark.svg"><img src="assets/viet-light.svg" width="100%" alt="Long Ngo · Việt Nam | Xử lý tiếng Việt · Hơn 4.000 năm văn hiến · Từ chữ Nôm đến dòng mã hôm nay"></picture>
 
-Trang gốc cho các dự án nghiên cứu, giáo dục, GIS/WebGIS và phần mềm mã nguồn mở thuộc tài khoản GitHub [xulytiengviet](https://github.com/xulytiengviet).
+**Xin chào, tôi là Dai-Long Ngo-Hoàng (Long Ngo).** Tôi viết phần mềm để máy tính đọc, phân tích và cất tiếng Việt.
 
-## Xác minh Google Search Console
+Chỉ một dấu thanh đã đưa ta từ *mã* trong “mã nguồn” sang *mạ* trong “ruộng mạ”. Làm thế nào để máy nhận ra dấu ấy, hiểu đúng từ trong câu và đọc lên thành tiếng?
 
-- Tệp được chuẩn bị: [google052c9bd24ad20cdb.html](./google052c9bd24ad20cdb.html).
-- Nội dung theo quy ước Google Site Verification API: `google-site-verification: google052c9bd24ad20cdb.html`.
-- **Cần đối chiếu với tệp gốc tải từ Google Search Console**. Nếu Google cấp nội dung khác, phải thay bằng nội dung gốc không chỉnh sửa.
-- Để tệp xuất hiện tại `https://xulytiengviet.github.io/google052c9bd24ad20cdb.html`, repository cần có tên **`xulytiengviet.github.io`** và GitHub Pages cần được cấu hình deploy từ `main` / `/(root)`.
-- Repository hiện tại có tên `xulytiengviet`; nếu giữ tên này, GitHub Pages của repo sẽ dùng đường dẫn dự án `https://xulytiengviet.github.io/xulytiengviet/` thay vì phục vụ ở tên miền gốc.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/thanh-dark.svg"><img src="assets/thanh-light.svg" width="100%" alt="Sáu thanh tiếng Việt · ma (ngang), mà (huyền), má (sắc), mả (hỏi), mã (ngã), mạ (nặng)"></picture>
 
-### Các bước quản trị còn lại
+## Từ con chữ đến tiếng nói
 
-1. Trong **Settings → General → Repository name**, đổi tên repository thành `xulytiengviet.github.io` (nếu muốn sử dụng chính repo này làm user site). **Lưu ý:** việc đổi tên sẽ không còn sử dụng repo này làm kho README hồ sơ GitHub đặc biệt.
-2. Trong **Settings → Pages**, chọn **Deploy from a branch**, `main`, `/(root)` rồi lưu.
-3. Mở trực tiếp `https://xulytiengviet.github.io/google052c9bd24ad20cdb.html` bằng cửa sổ ẩn danh. Phải thấy đúng một dòng xác minh.
-4. Trên Google Search Console, kiểm tra property URL-prefix chính xác và nhấn **VERIFY**.
-5. Trong **Security & Manual Actions → Security Issues**, kiểm tra/cải thiện các vấn đề bảo mật thực tế và gửi **Request Review** nếu cần. Xác minh quyền sở hữu **không tự động gỡ cảnh báo Safe Browsing**.
+<p>
+<a href="https://github.com/xulytiengviet/CVNSS4.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/CVNSS4.0-dark.svg"><img src="assets/CVNSS4.0-light.svg" width="49%" alt="CVNSS4.0 · Thử viết Chữ VN Song Song 4.0"></picture></a>
+<a href="https://github.com/xulytiengviet/vcornlp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vcornlp-dark.svg"><img src="assets/vcornlp-light.svg" width="49%" alt="VCorNLP · Khai thác dữ liệu tiếng Việt"></picture></a>
+</p>
 
-## Nguyên tắc an toàn
+<p>
+<a href="https://github.com/xulytiengviet/synlog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/synlog-dark.svg"><img src="assets/synlog-light.svg" width="49%" alt="Synlog · Phân tích lập luận bằng luật logic"></picture></a>
+<a href="https://github.com/xulytiengviet/Backbone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/Backbone-dark.svg"><img src="assets/Backbone-light.svg" width="49%" alt="Backbone · Đọc văn bản thành tiếng"></picture></a>
+</p>
 
-Trang `index.html` không tải JavaScript bên ngoài, không có đăng nhập, không yêu cầu mật khẩu, seed phrase hay khóa riêng, không kích hoạt giao dịch blockchain.
+<p>
+<a href="https://github.com/xulytiengviet/vipromt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vipromt-dark.svg"><img src="assets/vipromt-light.svg" width="49%" alt="ViPromt · Biên dịch câu lệnh cho AI"></picture></a>
+<a href="https://github.com/xulytiengviet/BilaRuntime"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/BilaRuntime-dark.svg"><img src="assets/BilaRuntime-light.svg" width="49%" alt="BilaRuntime · Tính toán với số tam phân"></picture></a>
+</p>
 
-Tài liệu:
-- [Google Search Console – Verify site ownership](https://support.google.com/webmasters/answer/9008080)
-- [GitHub Pages – What is GitHub Pages?](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+**Thử ngay trên trình duyệt** · [Viết với CVNSS4.0](https://xulytiengviet.github.io/CVNSS4.0/) · [Thử luật Synlog](https://xulytiengviet.github.io/synlog/) · [Biên dịch với ViPromt](https://xulytiengviet.github.io/vipromt/)
+
+[Khám phá tất cả kho mã nguồn →](https://github.com/xulytiengviet?tab=repositories)
