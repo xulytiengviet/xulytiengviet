@@ -1,6 +1,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/viet-dark.svg"><img src="assets/viet-light.svg" width="100%" alt="Long Ngo · Việt Nam | Xử lý tiếng Việt · Hơn 4.000 năm văn hiến · Từ chữ Nôm đến dòng mã hôm nay"></picture>
 
-**Xin chào, tôi là Dai-Long Ngo-Hoàng (Long Ngo).** Tôi viết phần mềm để máy tính đọc, phân tích và cất tiếng Việt.
+## Kho lưu trữ mã nguồn CVNSS4.0 và xử lý tiếng Việt
+
+[Tham gia nhóm Tôi Yêu Chữ Việt 4.0 trên Facebook](https://www.facebook.com/groups/toiyeuchuviet4.0)
+
+**Xin chào, tôi là Dai-Long Ngo-Hoàng (Long Ngo).** Tôi viết phần mềm để máy tính phân tích và đọc văn bản tiếng Việt thành tiếng.
 
 Chỉ một dấu thanh đã đưa ta từ *mã* trong “mã nguồn” sang *mạ* trong “ruộng mạ”. Làm thế nào để máy nhận ra dấu ấy, hiểu đúng từ trong câu và đọc lên thành tiếng?
 
